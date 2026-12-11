@@ -1,0 +1,14 @@
+# Raw PDFs are large (~160 MB) and reproducible via `python -m src.ingest.download_icmr`
+data/raw_pdfs/*.pdf
+data/raw_pdfs/*.part
+
+# Python / environment
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.pytest_cache/
+*.log
+.DS_Store
